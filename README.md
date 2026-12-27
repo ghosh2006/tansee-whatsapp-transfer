@@ -62,3 +62,4 @@ Do one full backup scan before you promise a customer anything. That single habi
 Tansee WhatsApp Transfer is a third party tool unrelated to WhatsApp or Meta. WhatsApp is a trademark of Meta Platforms. Behaviour can differ between app versions and Windows builds, so confirm specifics with the vendor.
 
 <!-- m:81372970df -->
+
